@@ -45,7 +45,7 @@ model Post {
   views      Int       @default(0)
   claps      Int       @default(0)
   createdAt  DateTime  @default(now())
-  updatedAt  DateTime  @updatedAt
+  updatedAt  DateTime  @updatedAt 
 }
 
 model Tag {
